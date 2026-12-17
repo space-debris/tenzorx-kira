@@ -1593,5 +1593,23 @@
       "note": null
     },
     "created_at": "2026-04-18T06:39:51.015237"
+  },
+  {
+    "id": "aa0c4716-3c0a-4348-b19e-218958ce1131",
+    "org_id": "11111111-1111-1111-1111-111111111111",
+    "entity_type": "case",
+    "entity_id": "61111111-1111-1111-1111-111111111111",
+    "action": "exported",
+    "description": "Exported deterministic case bundle",
+    "actor_user_id": "21111111-1111-1111-1111-111111111111",
+    "actor_name": "Maya Sharma",
+    "metadata": {
+      "document_bundle_id": "be10e50c-b647-4519-bc39-df2e37fefd89",
+      "formats": [
+        "json",
+        "pdf"
+      ]
+    },
+    "created_at": "2026-12-17T15:48:41.129886"
   }
 ]
